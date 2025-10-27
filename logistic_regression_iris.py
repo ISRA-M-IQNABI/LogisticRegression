@@ -10,7 +10,7 @@ iris = load_iris()
 X = iris.data        # Features
 y = iris.target      # Labels
 
-
+#setosa and versicolor
 X = X[y != 2]
 y = y[y != 2]
 
